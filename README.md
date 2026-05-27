@@ -11,7 +11,7 @@
 ---
 
 <p align="center">
-Foco em Banco de Dados e desenvolvimento de soluções tecnológicas.
+Especialista em Desenvolvimento,  e arquitetura de soluções de alto nivel e escalvéis
 </p>
 
 <p align="center">
